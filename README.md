@@ -24,7 +24,7 @@ Through Excel formulas, PivotTables, PivotCharts, calculated fields, and interac
 
 The dashboard brings the different analytical components together into one interactive reporting interface.
 
-![E-Commerce sales Dashboard](Images/ecommerce-dashboard)
+![E-Commerce sales Dashboard](Images/ecommerce-dashboard.png)
 
 *Dashboard features: Executive KPIs, year-over-year growth, product analysis, state-level sales map, category sales share, top customers, category profit, top sub-categories, and monthly sales and profit trends.*
 
