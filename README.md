@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Sales Analysis | Excel Dashboard
+# E-Commerce Sales Analysis | Excel Dashboard
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Data%20Analytics-0078D4?style=for-the-badge](https://img.shields.io/badge/Data%20Analytics-0078D4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/PivotTables-4472C4?style=for-the-badge](https://img.shields.io/badge/PivotTables-4472C4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Excel%20Formulas-217346?style=for-the-badge](https://img.shields.io/badge/Excel%20Formulas-217346?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Interactive%20Dashboard-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Interactive%20Dashboard-6A5ACD?style=for-the-badge)"/> \</p>
 
@@ -13,6 +13,16 @@ This project explores an e-commerce retail dataset containing 9,994 transaction 
 The objective was to transform transactional data into meaningful business insights using Microsoft Excel.
 
 Through Excel formulas, PivotTables, PivotCharts, calculated fields, and interactive slicers, I developed a dashboard that enables stakeholders to monitor business performance and identify opportunities to improve profitability and sales growth.
+
+## Dashboard Preview
+
+The dashboard brings the different analytical components together into one interactive reporting interface.
+
+![E-commerce sales Dashboard](Images/e-commerce-dashboard)
+
+*Dashboard features: Executive KPIs, year-over-year growth, product analysis, state-level sales map, category sales share, top customers, category profit, top sub-categories, and monthly sales and profit trends.*
+
+---
 
 ### Key Performance Indicators
 
@@ -313,7 +323,7 @@ These allow users to explore performance across different shipping methods and g
 
 ---
 
-## 🔍 Key Findings and Business Insights
+## Key Findings and Business Insights
 
 The following findings are based on the workbook's PivotTable results and underlying transaction data.
 
@@ -467,17 +477,7 @@ Evaluate products using both sales and profit metrics rather than relying solely
 
 ---
 
-## 🖥️ Dashboard Preview
-
-The dashboard brings the different analytical components together into one interactive reporting interface.
-
-
-
-*Dashboard features: Executive KPIs, year-over-year growth, product analysis, state-level sales map, category sales share, top customers, category profit, top sub-categories, and monthly sales and profit trends.*
-
----
-
-## 📈 Business Value of the Project
+## Business Value of the Project
 
 This project demonstrates how Microsoft Excel can be used to transform raw transactional data into structured business reporting.
 
