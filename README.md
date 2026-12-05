@@ -1,6 +1,12 @@
 # E-Commerce Sales Analysis | Excel Dashboard
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Data%20Analytics-0078D4?style=for-the-badge](https://img.shields.io/badge/Data%20Analytics-0078D4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/PivotTables-4472C4?style=for-the-badge](https://img.shields.io/badge/PivotTables-4472C4?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Excel%20Formulas-217346?style=for-the-badge](https://img.shields.io/badge/Excel%20Formulas-217346?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Interactive%20Dashboard-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Interactive%20Dashboard-6A5ACD?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
+  <img src="https://img.shields.io/badge/Data_Analytics-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PivotTables-4472C4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Excel_Formulas-217346?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Interactive_Dashboard-6A5ACD?style=for-the-badge">
+</p>
 
 **An end-to-end E-Commerce Sales Analysis project using Microsoft Excel to evaluate sales performance, profitability, customer purchasing behaviour, product performance, and regional sales distribution.**
 
@@ -18,7 +24,7 @@ Through Excel formulas, PivotTables, PivotCharts, calculated fields, and interac
 
 The dashboard brings the different analytical components together into one interactive reporting interface.
 
-![E-commerce sales Dashboard](Images/e-commerce-dashboard)
+![E-commerce sales Dashboard](Images/ecommerce-dashboard)
 
 *Dashboard features: Executive KPIs, year-over-year growth, product analysis, state-level sales map, category sales share, top customers, category profit, top sub-categories, and monthly sales and profit trends.*
 
